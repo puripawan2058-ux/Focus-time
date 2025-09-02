@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title></title>
+  <link rel="stylesheet" href="style.css" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Main UI -->
+  <div class="ui-container" id="ui">
+    <h1>Focus Timer</h1>
+
+    <!-- Preset Buttons -->
+    <div class="preset-section">
+      <label>Select Focus Time:</label>
+      <button class="preset" data-time="30">30 min</button>
+      <button class="preset" data-time="45">45 min</button>
+      <button class="preset" data-time="60">60 min</button>
+    </div>
+
+    <!-- Custom Focus Time Input -->
+    <div class="custom-section">
+      <label for="customFocus">Or Enter Custom Focus Time (minutes):</label>
+      <input type="number" id="customFocus" min="1" max="180" placeholder="e.g. 25">
+    </div>
+
+    <!-- Nap Time Input -->
+    <div class="nap-section">
+      <label for="napTime">Nap Time After Focus (minutes):</label>
+      <input type="number" id="napTime" min="1" max="60" value="5">
+    </div>
+
+    <!-- Mute Option -->
+    <div class="mute-section">
+      <label><input type="checkbox" id="muteToggle"> Mute Alarm Sound</label>
+    </div>
+
+    <!-- Start Button -->
+    <button id="start">Start Focus</button>
+  </div>
+
+  <!-- Timer Display -->
+  <div class="timer-container" id="timerContainer" style="display: none;">
+    <div class="mode-label" id="modeLabel"></div>
+    <div id="timer">00:00</div>
+  </div>
+
+  <!-- Nap Start Button -->
+  <div class="nap-start" id="napStartContainer" style="display: none;">
+    <div class="nap-label">Focus complete!</div>
+    <button id="startNap">Start Nap</button>
+  </div>
+
+  <!-- Alarm Sound -->
+  <audio id="alarmSound" src="alarm.mp3" preload="auto"></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>

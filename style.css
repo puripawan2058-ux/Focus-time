@@ -1,0 +1,126 @@
+/* Global styles */
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #000;
+  color: #fff;
+  font-family: 'Inter', sans-serif;
+  height: 100vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+/* UI container shown at the beginning and after everything ends */
+.ui-container {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  align-items: center;
+}
+
+/* Buttons (Start, Preset, etc.) */
+button {
+  font-size: 1.2rem;
+  padding: 12px 24px;
+  background-color: #fff;
+  color: #000;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+button:hover {
+  background-color: #ddd;
+}
+
+.preset.selected {
+  background-color: #999;
+  color: #fff;
+}
+
+/* Input sections */
+.custom-section,
+.nap-section,
+.mute-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+input[type="number"] {
+  font-size: 1rem;
+  padding: 10px;
+  width: 100px;
+  text-align: center;
+  border-radius: 6px;
+  border: none;
+}
+
+/* Timer display area */
+#timerContainer {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100vw;
+}
+
+/* Countdown timer text */
+#timer {
+  font-size: 12rem;
+  font-weight: 700;
+  transition: font-size 1s linear, opacity 1s ease;
+  opacity: 1;
+}
+
+/* Mode label (e.g. Nap Time) */
+.mode-label {
+  font-size: 1.5rem;
+  color: #ccc;
+  margin-bottom: 20px;
+  height: 2rem;
+  transition: opacity 1s ease;
+}
+
+/* Nap Start Section */
+.nap-start {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: #000;
+  color: #fff;
+  padding: 40px;
+  border-radius: 10px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 0 40px rgba(255, 255, 255, 0.1);
+}
+
+.nap-label {
+  font-size: 2rem;
+}
+
+/* Responsive timer size on smaller screens */
+@media (max-width: 768px) {
+  #timer {
+    font-size: 6rem;
+  }
+
+  .nap-label {
+    font-size: 1.5rem;
+  }
+
+  button {
+    font-size: 1rem;
+    padding: 10px 20px;
+  }
+}
